@@ -1,0 +1,15 @@
+D:\DotNetTraining\E-Commerce Payment Processing System\bin\Debug\net10.0\E-Commerce Payment Processing System.exe
+D:\DotNetTraining\E-Commerce Payment Processing System\bin\Debug\net10.0\E-Commerce Payment Processing System.deps.json
+D:\DotNetTraining\E-Commerce Payment Processing System\bin\Debug\net10.0\E-Commerce Payment Processing System.runtimeconfig.json
+D:\DotNetTraining\E-Commerce Payment Processing System\bin\Debug\net10.0\E-Commerce Payment Processing System.dll
+D:\DotNetTraining\E-Commerce Payment Processing System\bin\Debug\net10.0\E-Commerce Payment Processing System.pdb
+D:\DotNetTraining\E-Commerce Payment Processing System\obj\Debug\net10.0\E-Commerce Payment Processing System.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetTraining\E-Commerce Payment Processing System\obj\Debug\net10.0\E-Commerce Payment Processing System.AssemblyInfoInputs.cache
+D:\DotNetTraining\E-Commerce Payment Processing System\obj\Debug\net10.0\E-Commerce Payment Processing System.AssemblyInfo.cs
+D:\DotNetTraining\E-Commerce Payment Processing System\obj\Debug\net10.0\E-Commerce Payment Processing System.csproj.CoreCompileInputs.cache
+D:\DotNetTraining\E-Commerce Payment Processing System\obj\Debug\net10.0\E-Commerce Payment Processing System.dll
+D:\DotNetTraining\E-Commerce Payment Processing System\obj\Debug\net10.0\refint\E-Commerce Payment Processing System.dll
+D:\DotNetTraining\E-Commerce Payment Processing System\obj\Debug\net10.0\E-Commerce Payment Processing System.pdb
+D:\DotNetTraining\E-Commerce Payment Processing System\obj\Debug\net10.0\E-Commerce Payment Processing System.genruntimeconfig.cache
+D:\DotNetTraining\E-Commerce Payment Processing System\obj\Debug\net10.0\ref\E-Commerce Payment Processing System.dll
+D:\DotNetTraining\E-Commerce Payment Processing System\obj\Debug\net10.0\E-Commer.5C37EB1B.Up2Date
